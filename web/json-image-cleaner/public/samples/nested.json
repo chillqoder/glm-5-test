@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Nested Product A",
+      "image": "https://picsum.photos/seed/na1/400/300.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Nested Product B",
+      "image": "https://invalid-nested-url.com/broken.jpg"
+    }
+  ],
+  "metadata": {
+    "total": 2,
+    "source": "test"
+  }
+}

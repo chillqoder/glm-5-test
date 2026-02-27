@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "title": "Product A",
+    "description": "A great product",
+    "images": [
+      "https://picsum.photos/seed/a1/400/300.jpg",
+      "https://picsum.photos/seed/a2/400/300.jpg"
+    ],
+    "price": 29.99
+  },
+  {
+    "id": 2,
+    "name": "Product B",
+    "description": "Another great product",
+    "thumbnail": "https://picsum.photos/seed/b1/400/300.jpg",
+    "gallery": [
+      "https://picsum.photos/seed/b2/400/300.jpg",
+      "https://picsum.photos/seed/b3/400/300.jpg",
+      "https://invalid-url-that-does-not-exist.com/broken.jpg"
+    ],
+    "price": 49.99
+  },
+  {
+    "id": 3,
+    "title": "Product C - No Images",
+    "description": "Product without any images",
+    "price": 19.99
+  },
+  {
+    "id": 4,
+    "name": "Product D",
+    "description": "Product with broken images",
+    "images": [
+      "https://httpbin.org/status/404",
+      "https://this-url-does-not-exist-12345.com/image.jpg"
+    ],
+    "price": 9.99
+  },
+  {
+    "id": 5,
+    "title": "Product E",
+    "description": "Product with mixed status images",
+    "images": [
+      "https://picsum.photos/seed/e1/400/300.jpg",
+      "https://invalid-url.com/broken.jpg",
+      "https://picsum.photos/seed/e2/400/300.jpg"
+    ],
+    "price": 39.99
+  }
+]

@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MVPBot — AI платформа для запуска стартапов. MVP за 14 дней без хаоса и лишних затрат.">
+  <title>MVPBot — AI платформа для запуска стартапов</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="MVPBot">
+        <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="var(--green-700)"/>
+          <text x="40" y="23" fill="var(--white)" font-family="Unbounded, sans-serif" font-size="20" font-weight="700">MVPBot</text>
+          <path d="M8 12L12 20L16 12L20 20L24 12" stroke="var(--white)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#features" class="nav__link">Продукт</a></li>
+          <li><a href="#pricing" class="nav__link">Тарифы</a></li>
+          <li><a href="#marketplace" class="nav__link">Marketplace</a></li>
+          <li><a href="#agents" class="nav__link">Агенты</a></li>
+          <li><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+      
+      <a href="#contact" class="btn btn--primary header__cta">Получить план запуска</a>
+      
+      <button class="header__burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">MVP за 14 дней без хаоса и лишних затрат</h1>
+          <p class="hero__subtitle">За 14 дней вы получите стратегию и документацию, готовый MVP. 9 дней на анализ, 5 дней на разработку.</p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary btn--large">Получить план запуска</a>
+            <a href="#pricing" class="btn btn--secondary btn--large">Узнать тарифы</a>
+          </div>
+          <ul class="hero__features">
+            <li>Бизнес-план</li>
+            <li>Анализ рынка</li>
+            <li>Документация MVP</li>
+            <li>Go‑to‑market</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__illustration" id="hero-animation">
+            <div class="hero__illustration-placeholder">
+              <div class="hero__bg-glow"></div>
+              <div class="floating-card card-1">
+                <span class="floating-card__icon"><i class="ph ph-chart-line-up"></i></span>
+                <span class="floating-card__text">Анализ рынка</span>
+              </div>
+              <div class="floating-card card-2">
+                <span class="floating-card__icon"><i class="ph ph-rocket-launch"></i></span>
+                <span class="floating-card__text">MVP за 14 дней</span>
+              </div>
+              <div class="floating-card card-3">
+                <span class="floating-card__icon"><i class="ph ph-lightning"></i></span>
+                <span class="floating-card__text">Идея</span>
+              </div>
+              <svg class="hero__mesh" viewBox="0 0 560 560" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="meshGlow" x1="120" y1="330" x2="440" y2="470" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#7ee7c6" stop-opacity="0.25"/>
+                    <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <rect x="80" y="70" width="400" height="260" rx="28" class="mesh-panel"/>
+                <rect x="110" y="100" width="340" height="58" rx="16" class="mesh-panel" opacity="0.55"/>
+                <text class="mesh-label" x="135" y="137">АНАЛИЗ РЫНКА</text>
+                <path class="mesh-line" d="M140 185H420"/>
+                <path class="mesh-line" d="M140 210H360"/>
+                <path class="mesh-line" d="M140 235H390"/>
+                <polyline class="mesh-accent" points="145,250 190,230 240,245 290,210 335,220 385,195"/>
+
+                <rect x="110" y="190" width="150" height="100" rx="18" class="mesh-panel" opacity="0.7"/>
+                <circle class="mesh-accent" cx="185" cy="238" r="26"/>
+                <path class="mesh-line" d="M168 238H202"/>
+                <path class="mesh-line" d="M185 222V254"/>
+                <text class="mesh-label" x="135" y="278">ИДЕЯ</text>
+
+                <rect x="300" y="190" width="150" height="100" rx="18" class="mesh-panel" opacity="0.7"/>
+                <path class="mesh-accent" d="M328 240L352 262L396 212"/>
+                <text class="mesh-label" x="312" y="278">MVP 14 ДНЕЙ</text>
+
+                <rect x="120" y="320" width="320" height="150" rx="28" fill="url(#meshGlow)" opacity="0.8"/>
+                <path class="mesh-line" d="M140 360H420"/>
+                <path class="mesh-line" d="M140 392H380"/>
+                <path class="mesh-line" d="M140 424H340"/>
+                <text class="mesh-caption" x="140" y="458">ИТ‑панель: идея → анализ → MVP</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section__title">Полный цикл подготовки MVP</h2>
+        <p class="section__subtitle">Получите все ключевые материалы от идеи рынка до документации для разработки и запуска.</p>
+        
+        <div class="features__grid">
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <i class="ph ph-lightbulb icon-unusual"></i>
+            </div>
+            <h3 class="feature-card__title">Проработка идеи</h3>
+            <p class="feature-card__text">Глубокий анализ и структурирование вашей идеи</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <i class="ph ph-users icon-unusual"></i>
+            </div>
+            <h3 class="feature-card__title">Анализ аудитории</h3>
+            <p class="feature-card__text">Исследование целевой аудитории и её потребностей</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <i class="ph ph-file-text icon-unusual"></i>
+            </div>
+            <h3 class="feature-card__title">Бизнес-план</h3>
+            <p class="feature-card__text">Полная финансовая модель и стратегия развития</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <i class="ph ph-map-trifold icon-unusual"></i>
+            </div>
+            <h3 class="feature-card__title">План действий</h3>
+            <p class="feature-card__text">Чёткий roadmap с этапами и сроками</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <i class="ph ph-code icon-unusual"></i>
+            </div>
+            <h3 class="feature-card__title">MVP‑документация</h3>
+            <p class="feature-card__text">PRD, техническое задание, user stories</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-card__icon">
+              <i class="ph ph-rocket-launch icon-unusual"></i>
+            </div>
+            <h3 class="feature-card__title">Реализация</h3>
+            <p class="feature-card__text">Разработка MVP и подготовка к запуску</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline" id="timeline">
+      <div class="container">
+        <h2 class="section__title">График от идеи до первых пользователей за 14 дней</h2>
+        <p class="section__subtitle">9 дней на стратегию и документацию, 5 дней на разработку MVP</p>
+        
+        <div class="timeline__wrapper">
+          <div class="timeline__line"></div>
+          
+          <div class="timeline__cards">
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <span class="timeline__card-days">Дни 1–3</span>
+                <h3 class="timeline__card-title">Идеи — Рынок</h3>
+              </div>
+              <p class="timeline__card-text">Проверяем спрос, конкуренты, формируем сильное позиционирование, анализ рынка, портрет аудитории, ценность продукта.</p>
+            </div>
+            
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <span class="timeline__card-days">Дни 4–6</span>
+                <h3 class="timeline__card-title">Архитектура MVP</h3>
+              </div>
+              <p class="timeline__card-text">Определяем ядро продукта, фичи, ключевые сценарии, юзерфлоу, функциональные требования, структура данных.</p>
+            </div>
+            
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <span class="timeline__card-days">Дни 7–9</span>
+                <h3 class="timeline__card-title">Бизнес‑запуск</h3>
+              </div>
+              <p class="timeline__card-text">Составляем экономику, каналы привлечения, стратегии роста.</p>
+            </div>
+            
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <span class="timeline__card-days">Дни 10–14</span>
+                <h3 class="timeline__card-title">Создание MVP</h3>
+              </div>
+              <p class="timeline__card-text">Вайп-кодинг MVP, QA, feedback, подготовка релиза.</p>
+            </div>
+            
+            <div class="timeline__card timeline__card--final">
+              <div class="timeline__card-header">
+                <span class="timeline__card-days">Финал</span>
+                <h3 class="timeline__card-title">После 14 дней</h3>
+              </div>
+              <p class="timeline__card-text">Релиз: первые пользователи, маркетинг, PR, онбординг.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div class="container promo__inner">
+        <h2 class="promo__title">AI‑платформа для запуска стартапов — MVP за 14 дней</h2>
+        <a href="#contact" class="btn btn--primary btn--large">Начать запуск сейчас</a>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section__title">Тарифы</h2>
+        <p class="section__subtitle">Выберите подходящий план для вашего проекта</p>
+        
+        <div class="pricing__grid">
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <h3 class="pricing-card__title">Базовый</h3>
+              <div class="pricing-card__price">
+                <span class="pricing-card__amount">2 999</span>
+                <span class="pricing-card__currency">₽/мес</span>
+              </div>
+            </div>
+            <ul class="pricing-card__features">
+              <li><i class="ph ph-check"></i> 1 проект в месяц</li>
+              <li><i class="ph ph-check"></i> Быстрый анализ идеи</li>
+              <li><i class="ph ph-check"></i> План запуска за 14 дней</li>
+              <li><i class="ph ph-check"></i> Экспорт в PDF</li>
+              <li><i class="ph ph-check"></i> Включено: 3 000 токенов/мес</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary pricing-card__cta">Купить</a>
+          </div>
+          
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-card__badge">Рекомендуем</div>
+            <div class="pricing-card__header">
+              <h3 class="pricing-card__title">Профессиональный</h3>
+              <div class="pricing-card__price">
+                <span class="pricing-card__amount">9 999</span>
+                <span class="pricing-card__currency">₽/мес</span>
+              </div>
+            </div>
+            <ul class="pricing-card__features">
+              <li><i class="ph ph-check"></i> Неограниченное количество проектов</li>
+              <li><i class="ph ph-check"></i> Полная MVP‑документация</li>
+              <li><i class="ph ph-check"></i> Бизнес‑планы, финансовая модель</li>
+              <li><i class="ph ph-check"></i> Анализ рынка и конкурентов</li>
+              <li><i class="ph ph-check"></i> Приоритетная поддержка</li>
+              <li><i class="ph ph-check"></i> Включено: 10 000 токенов/мес</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary pricing-card__cta">Купить</a>
+          </div>
+          
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <h3 class="pricing-card__title">Токены</h3>
+              <p class="pricing-card__label">Токены единовременные — без подписки</p>
+              <div class="pricing-card__price">
+                <span class="pricing-card__amount">990</span>
+                <span class="pricing-card__currency">₽</span>
+              </div>
+              <p class="pricing-card__tokens" id="token-calc"></p>
+            </div>
+            <p class="pricing-card__note">Гибкое использование, токены без срока действия, доступ к регистрации.</p>
+            <a href="#contact" class="btn btn--secondary pricing-card__cta">Купить токены</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section__title">Частые вопросы</h2>
+        
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__question">Как расходуются токены? <i class="ph ph-plus"></i></summary>
+            <p class="faq__answer">Каждый запрос или генерация потребляет токены. Мелкие операции — 1–10 токенов, генерация полного плана — ~100–500 токенов (пример).</p>
+          </details>
+          
+          <details class="faq__item">
+            <summary class="faq__question">Могу ли я экспортировать документацию? <i class="ph ph-plus"></i></summary>
+            <p class="faq__answer">Да — PDF / MD / JSON.</p>
+          </details>
+          
+          <details class="faq__item">
+            <summary class="faq__question">Насколько точные результаты? <i class="ph ph-plus"></i></summary>
+            <p class="faq__answer">Результат зависит от входных данных; платформа даёт рабочие гипотезы и требует human‑in‑the‑loop проверку.</p>
+          </details>
+          
+          <details class="faq__item">
+            <summary class="faq__question">Есть ли бесплатный период? <i class="ph ph-plus"></i></summary>
+            <p class="faq__answer">Опционально: 7‑дневный trial с 500 токенами.</p>
+          </details>
+          
+          <details class="faq__item">
+            <summary class="faq__question">Связаться с поддержкой <i class="ph ph-plus"></i></summary>
+            <p class="faq__answer">Напишите нам на <a href="mailto:hi@mvpbot.ai">hi@mvpbot.ai</a></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="marketplace" id="marketplace">
+      <div class="container">
+        <h2 class="section__title">Marketplace идей</h2>
+        <p class="section__subtitle">Готовые идеи с первичной валидацией — купите и получите стартовый пакет</p>
+        
+        <div class="marketplace__grid">
+          <div class="marketplace-card">
+            <div class="marketplace-card__content">
+              <h3 class="marketplace-card__title">EcoShop AI</h3>
+              <p class="marketplace-card__desc">Маркетплейс для локальных экологичных товаров с AI‑рекомендациями.</p>
+              <div class="marketplace-card__deliverables">
+                <span>One-pager</span>
+                <span>TAM</span>
+                <span>Конкурентный анализ</span>
+              </div>
+            </div>
+            <div class="marketplace-card__footer">
+              <span class="marketplace-card__price">15 000 ₽</span>
+              <a href="#contact" class="btn btn--small">Подробнее</a>
+            </div>
+          </div>
+          
+          <div class="marketplace-card">
+            <div class="marketplace-card__content">
+              <h3 class="marketplace-card__title">AutoMVP Store</h3>
+              <p class="marketplace-card__desc">Генератор лендингов и MVP для локального бизнеса (шаблоны + интеграции).</p>
+              <div class="marketplace-card__deliverables">
+                <span>Продуктовая идея</span>
+                <span>Минимальный фреймворк</span>
+                <span>План монетизации</span>
+              </div>
+            </div>
+            <div class="marketplace-card__footer">
+              <span class="marketplace-card__price">10 000 ₽</span>
+              <a href="#contact" class="btn btn--small">Подробнее</a>
+            </div>
+          </div>
+          
+          <div class="marketplace-card">
+            <div class="marketplace-card__content">
+              <h3 class="marketplace-card__title">HealthFace AI</h3>
+              <p class="marketplace-card__desc">Сервис персонализированных планов здоровья с ИИ‑ассистентом.</p>
+              <div class="marketplace-card__deliverables">
+                <span>Краткая документация</span>
+                <span>Целевая аудитория</span>
+                <span>Оценка рынка</span>
+              </div>
+            </div>
+            <div class="marketplace-card__footer">
+              <span class="marketplace-card__price">12 500 ₽</span>
+              <a href="#contact" class="btn btn--small">Подробнее</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="marketplace__cta">
+          <a href="#contact" class="btn btn--primary btn--large">Открыть Marketplace</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+      <div class="container">
+        <h2 class="section__title">Почему MVPBot</h2>
+        
+        <ul class="benefits__list">
+          <li class="benefits__item">
+            <span class="benefits__icon"><i class="ph ph-chart-bar"></i></span>
+            <span>Глубокий анализ рынка</span>
+          </li>
+          <li class="benefits__item">
+            <span class="benefits__icon"><i class="ph ph-check-circle"></i></span>
+            <span>Валидация идеи и спроса</span>
+          </li>
+          <li class="benefits__item">
+            <span class="benefits__icon"><i class="ph ph-file-check"></i></span>
+            <span>Готовые артефакты (one‑pager, PRD, flow, financials)</span>
+          </li>
+          <li class="benefits__item">
+            <span class="benefits__icon"><i class="ph ph-paper-plane-tilt"></i></span>
+            <span>Быстрый запуск — от идеи до релиза</span>
+          </li>
+          <li class="benefits__item">
+            <span class="benefits__icon"><i class="ph ph-handshake"></i></span>
+            <span>Human‑in‑the‑loop финальная проверка</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="agents" id="agents">
+      <div class="container">
+        <h2 class="section__title">Агенты</h2>
+        <p class="section__subtitle">AI‑агенты для каждого этапа разработки</p>
+        
+        <div class="agents__grid">
+          <div class="agent-card">
+            <div class="agent-card__icon"><i class="ph ph-layout"></i></div>
+            <h3 class="agent-card__title">Продукт‑архитектор</h3>
+            <p class="agent-card__desc">Определяет ядро, API, стек. Выход: PRD, ER‑diagram.</p>
+          </div>
+          
+          <div class="agent-card">
+            <div class="agent-card__icon"><i class="ph ph-trend-up"></i></div>
+            <h3 class="agent-card__title">Маркет‑аналитик</h3>
+            <p class="agent-card__desc">Изучает рынок, сегменты, каналы. Выход: TAM, конкурентный анализ.</p>
+          </div>
+          
+          <div class="agent-card">
+            <div class="agent-card__icon"><i class="ph ph-megaphone-simple"></i></div>
+            <h3 class="agent-card__title">Маркетинг‑специалист</h3>
+            <p class="agent-card__desc">Стратегии продвижения, первые каналы. Выход: launch plan, KPI.</p>
+          </div>
+          
+          <div class="agent-card">
+            <div class="agent-card__icon"><i class="ph ph-palette"></i></div>
+            <h3 class="agent-card__title">UX/Product Designer</h3>
+            <p class="agent-card__desc">Прототипы, user‑flows. Выход: Figma prototype.</p>
+          </div>
+          
+          <div class="agent-card">
+            <div class="agent-card__icon"><i class="ph ph-paint-brush"></i></div>
+            <h3 class="agent-card__title">UI Designer</h3>
+            <p class="agent-card__desc">Визуальная система, assets. Выход: UI‑kit.</p>
+          </div>
+          
+          <div class="agent-card">
+            <div class="agent-card__icon"><i class="ph ph-bank"></i></div>
+            <h3 class="agent-card__title">Финансовый advisor</h3>
+            <p class="agent-card__desc">Финмодель, unit economics. Выход: P&L, прогноз.</p>
+          </div>
+        </div>
+        
+        <div class="agents__cta">
+          <a href="#contact" class="btn btn--secondary">Нужен кастомный агент — обсудить задачу</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="turnkey" id="turnkey">
+      <div class="container">
+        <h2 class="section__title">Разработка под ключ</h2>
+        <p class="section__subtitle">Мы превращаем вашу документацию из MVP в готовый технологичный продукт.</p>
+        
+        <div class="turnkey__capabilities">
+          <div class="turnkey__item">
+            <span class="turnkey__icon"><i class="ph ph-globe"></i></span>
+            <span>SaaS web‑platform</span>
+          </div>
+          <div class="turnkey__item">
+            <span class="turnkey__icon"><i class="ph ph-device-mobile"></i></span>
+            <span>Mobile‑first (Flutter)</span>
+          </div>
+          <div class="turnkey__item">
+            <span class="turnkey__icon"><i class="ph ph-chat-text"></i></span>
+            <span>Telegram ecosystem</span>
+          </div>
+          <div class="turnkey__item">
+            <span class="turnkey__icon"><i class="ph ph-robot"></i></span>
+            <span>AI Engineering</span>
+          </div>
+          <div class="turnkey__item">
+            <span class="turnkey__icon"><i class="ph ph-cpu"></i></span>
+            <span>Custom LLM agents</span>
+          </div>
+        </div>
+        
+        <a href="#contact" class="btn btn--primary btn--large">Реализовать мой MVP</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__content">
+          <span class="contact__eyebrow">Старт в 3 шага</span>
+          <h2 class="section__title">Получить план запуска</h2>
+          <p class="contact__lead">Расскажите о продукте, мы разложим идею по этапам и подготовим персональный roadmap за 24 часа.</p>
+
+          <div class="contact__highlights">
+            <div class="contact__highlight">
+              <i class="ph ph-chart-line-up"></i>
+              <div>
+                <h3>Анализ рынка</h3>
+                <p>Выделяем сегменты и спрос</p>
+              </div>
+            </div>
+            <div class="contact__highlight">
+              <i class="ph ph-lightbulb"></i>
+              <div>
+                <h3>Проработка идеи</h3>
+                <p>Ценность, фичи, позиционирование</p>
+              </div>
+            </div>
+            <div class="contact__highlight">
+              <i class="ph ph-rocket-launch"></i>
+              <div>
+                <h3>MVP за 14 дней</h3>
+                <p>План, спринты и метрики</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__trust">
+            <span><i class="ph ph-shield-check"></i> Конфиденциально</span>
+            <span><i class="ph ph-clock"></i> Ответ за 24 часа</span>
+            <span><i class="ph ph-sparkle"></i> Без спама</span>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap">
+          <form class="contact__form" id="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Имя</label>
+              <input type="text" id="name" name="name" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="idea" class="form-label">Краткое описание идеи</label>
+              <textarea id="idea" name="idea" class="form-textarea" rows="4" required></textarea>
+            </div>
+            
+            <div class="form-group form-group--checkbox">
+              <input type="checkbox" id="consent" name="consent" class="form-checkbox" required>
+              <label for="consent" class="form-label form-label--checkbox">Согласен на обработку персональных данных</label>
+            </div>
+            
+            <button type="submit" class="btn btn--primary btn--large">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <p class="footer__copyright">© 2026 MVPBot. Все права защищены.</p>
+        <a href="mailto:hi@mvpbot.ai" class="footer__email">hi@mvpbot.ai</a>
+      </div>
+      <div class="footer__links">
+        <a href="#" class="footer__link">Privacy Policy</a>
+        <a href="#" class="footer__link">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="success-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content" role="dialog" aria-labelledby="modal-title">
+      <button class="modal__close" data-modal-close aria-label="Закрыть">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <h3 id="modal-title" class="modal__title">Спасибо!</h3>
+      <p class="modal__text">Мы подготовим ваш план запуска и свяжемся с вами.</p>
+      <button class="btn btn--primary" data-modal-close>Закрыть</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
